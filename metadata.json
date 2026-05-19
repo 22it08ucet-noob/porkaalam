@@ -1,0 +1,6 @@
+{
+  "name": "Porkaalam: The Golden Era of Taste",
+  "description": "An imperial Tamil dining experience featuring the golden era of Chettinad and Madurai flavors with AI-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
